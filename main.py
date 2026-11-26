@@ -1,14 +1,24 @@
 #!/usr/bin/env python3
 """The Funniest Excuse for Skipping a Meeting - Akun 1 (@walta-exchange).
 
+Reviser pass (26 Nov 2026, before the 18:39 WITA round): the builder
+entry was tested against a revision with a tighter setup and a
+camera-on punchline ("...so it's just a nap I'm expected to attend
+with my camera on."). Measured with SequenceMatcher (autojunk=False)
+against the 4 Laugh Sprint / Zero Use winner texts, the revision
+scored max 0.3516 / mean 0.2883, BELOW the builder text's max 0.4190
+/ mean 0.3112, and its punchline lands slower than the builder's
+three-word "a nap with witnesses". The revision was therefore NOT
+clearly stronger, so the builder text is kept as the final entry:
+fresh angle (a "no agenda" invite), first-person voice, one concrete
+scene, punchline in the last words - no stock wifi / cat / dentist
+excuse.
+
 Writes one razor-sharp, single-line excuse (<= 200 chars) to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
 
-Formula, learned from Make Fun text-bounty winners (Laugh Sprint,
-Zero Use): first-person voice, one concrete specific scene, punchline
-in the last words. The judge rewards: on-topic excuse, sharp
-surprising turn, true to office life, one tight line, fresh angle
-(no stock wifi / cat / dentist excuse).
+Judge brief (from RULES.txt): on-topic one-line excuse, sharp
+surprising turn, true to office life, one tight line, fresh angle.
 """
 
 import os
